@@ -1,0 +1,70 @@
+/* KB reels: real cover images, clamped titles, "show all" toggle */
+.reel.cover{background:#0b0617}
+.reel.cover::before{display:none}
+.reel.cover .reel-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.reel.cover:hover .reel-cover{transform:scale(1.05)}
+.reel.cover::after{background:linear-gradient(180deg,rgba(0,0,0,.25) 0,transparent 22%,transparent 58%,rgba(0,0,0,.82))}
+.reel.cover .reel-play{left:auto;right:14px;top:12px;translate:none;width:46px;height:46px}
+.reel.cover .reel-play .ic{width:20px;height:20px}
+.reel-info strong{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.reel-row.collapsed .reel:nth-child(n+16){display:none}
+.more-wrap{display:flex;justify-content:center;margin-top:30px}
+.more-btn{font-family:var(--tech,var(--head));font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:#fde9b0;padding:13px 30px;border-radius:99px;border:1.5px solid rgba(246,196,83,.7);background:rgba(246,196,83,.08);box-shadow:0 0 26px rgba(246,196,83,.25);transition:transform .3s,background .3s,box-shadow .3s}
+.more-btn:hover{transform:translateY(-3px);background:rgba(246,196,83,.2);box-shadow:0 0 40px rgba(246,196,83,.5)}
+/* the poster already carries its own title: keep the card clean */
+.reel.cover .reel-badge{display:none}
+.reel.cover .reel-play{right:10px;top:10px;width:38px;height:38px;background:rgba(0,0,0,.38)}
+.reel.cover .reel-play .ic{width:16px;height:16px}
+.reel.cover .reel-info strong{font-size:.86rem;-webkit-line-clamp:2;line-clamp:2}
+.reel.cover::after{background:linear-gradient(180deg,rgba(0,0,0,.2) 0,transparent 18%,transparent 55%,rgba(0,0,0,.88))}
+
+/* ---------- @thebhagyashriera section (personal Instagram website reels) ---------- */
+.era{--acc:#d946ef;background:linear-gradient(180deg,transparent,rgba(20,6,40,.9) 14%,rgba(20,6,40,.9) 86%,transparent)}
+.era .kicker{color:#e879f9}
+.era .title em{background:linear-gradient(120deg,#c4b5fd,#d946ef 60%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.era .logo-box{border-radius:50%;background:radial-gradient(circle at 30% 20%,#3b0f6b,#0d0420);border:2px solid rgba(217,70,239,.75);box-shadow:0 0 40px rgba(217,70,239,.45)}
+.era .logo-box img{object-fit:cover;object-position:50% 18%;border-radius:50%}
+.era .socials a{background:rgba(217,70,239,.1);border:1px solid rgba(217,70,239,.5);color:#f5d0fe}
+.era .socials a:hover{background:#d946ef;color:#fff;box-shadow:0 10px 34px rgba(217,70,239,.55)}
+.era .reels-title{color:#f5d0fe}
+.era-row{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.era-row .reel{width:calc(20% - 15px)}
+.era-card .reel-stk{top:20%;left:10%;width:80%}
+.era-handle{position:absolute;left:0;right:0;top:56px;text-align:center;font-family:var(--hud,var(--head));font-weight:800;font-size:.8rem;letter-spacing:.06em;color:#fff;text-shadow:0 0 14px rgba(217,70,239,.9),0 2px 10px rgba(0,0,0,.6);z-index:0}
+@media (max-width:1000px){.era-row .reel{width:calc(33.333% - 12px)}}
+@media (max-width:640px){.era-row{gap:14px}.era-row .reel{width:calc(50% - 7px)}.era-handle{font-size:.7rem;top:52px}}
+.era-card .reel-play{left:auto;right:10px;top:10px;translate:none;width:38px;height:38px;background:rgba(0,0,0,.38)}
+.era-card .reel-play .ic{width:16px;height:16px}
+.era-card .reel-info{gap:6px}
+.era-sub{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:var(--tech,var(--head));font-weight:600;font-size:.82rem;letter-spacing:.04em;color:#f5d0fe;opacity:.95}
+
+/* ======== Colour themes: KB = black + gold (like PAWverse = green + cream + gold), thebhagyashriera = black + violet ======== */
+.kb{--acc:#f6c453;background:#0a0804}
+.kb-sky{background:radial-gradient(ellipse 60% 40% at 80% 10%,rgba(246,196,83,.16),transparent 70%),radial-gradient(ellipse 50% 40% at 10% 80%,rgba(180,120,20,.14),transparent 70%)}
+.kb::before,.kb::after,.era::before,.era::after{content:"";position:absolute;left:0;right:0;height:90px;z-index:1;pointer-events:none}
+.kb::before,.era::before{top:0}.kb::after,.era::after{bottom:0}
+.kb::before{background:linear-gradient(180deg,var(--bg),transparent)}.kb::after{background:linear-gradient(0deg,var(--bg),transparent)}
+.kb .logo-box{background:radial-gradient(circle at 30% 20%,#2a2008,#050403);border:1.5px solid rgba(246,196,83,.75);box-shadow:0 0 40px rgba(246,196,83,.35)}
+.kb .reel{--bgr:linear-gradient(165deg,#050403,#1d1505 50%,#5a3f0c);--glow:rgba(246,196,83,.5);border-color:rgba(246,196,83,.5)}
+.kb .reel.logo{--bgr:linear-gradient(165deg,#050403,#1d1505 50%,#5a3f0c)}
+.kb .reel-badge{background:rgba(246,196,83,.18);color:#fde9b0;border:1px solid rgba(246,196,83,.4)}
+.kb .reel-play{background:rgba(246,196,83,.22);border-color:rgba(246,196,83,.8)}
+.kb .reel-go{background:#f6c453;color:#1a1204}
+.kb .more-btn{background:rgba(246,196,83,.1)}
+
+.era{--acc:#a855f7;background:#08030f}
+.era::before{background:linear-gradient(180deg,var(--bg),transparent)}.era::after{background:linear-gradient(0deg,var(--bg),transparent)}
+.era .reel{--bgr:linear-gradient(165deg,#05010a,#1b0836 50%,#5b21b6);--glow:rgba(168,85,247,.55);border-color:rgba(168,85,247,.55)}
+.era .reel-badge{background:rgba(168,85,247,.22);color:#f3e8ff;border:1px solid rgba(192,132,252,.45)}
+.era .reel-play{background:rgba(168,85,247,.28);border-color:rgba(216,180,254,.8)}
+.era .reel-go{background:#e9d5ff;color:#1a0b2e}
+.reel.cover .reel-info{margin-top:auto}
+
+/* PAWverse reels: 7 cards, centered rows */
+.paw-row{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;max-width:1100px;margin-inline:auto}
+.paw-row .reel{width:calc(25% - 14px)}
+@media (max-width:1000px){.paw-row .reel{width:calc(33.333% - 12px)}}
+@media (max-width:640px){.paw-row{gap:14px}.paw-row .reel{width:calc(50% - 7px)}}
+/* PAWverse cover cards: white title over the dark gradient, gold border */
+.paw .reel.cover{color:#fff;--bgr:#0b0617;border-color:rgba(216,168,62,.75)}
+.paw .reel.cover .reel-info strong{color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}

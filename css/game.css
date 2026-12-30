@@ -1,0 +1,103 @@
+/* Gaming layer — loaded last. Adds HUD, XP bar, achievements, crosshair, neon frames. Content is unchanged.
+   Press G to switch the whole game layer off/on. */
+:root{--cy:#22d3ee;--mg:#d946ef;--gold:#fbbf24;--hud:'Orbitron','Rajdhani','Segoe UI',system-ui,sans-serif;--tech:'Rajdhani','Segoe UI',system-ui,sans-serif}
+html.nogame .hud,html.nogame .toast-wrap,html.nogame .xhair,html.nogame .game-scan{display:none!important}
+
+/* techy labels */
+.links a,.kicker,.btn,.chips em,.step,.num,.socials a,.chip,.tag,.reel-badge,.reel-go,.reels-title{font-family:var(--tech);font-weight:700;letter-spacing:.08em}
+.links a{font-size:.98rem;text-transform:uppercase}
+.btn{text-transform:uppercase;letter-spacing:.14em}
+.scene-card span{font-family:var(--hud);font-size:1.05rem}
+
+/* CRT scanlines */
+.game-scan{position:fixed;inset:0;z-index:147;pointer-events:none;opacity:.06;background:repeating-linear-gradient(0deg,#000 0,#000 1px,transparent 1px,transparent 3px)}
+
+/* HUD-style corner brackets on cards */
+.skill,.proj,.c-card,.tl-card,.facts li{
+  background-image:
+    linear-gradient(var(--cy),var(--cy)),linear-gradient(var(--cy),var(--cy)),
+    linear-gradient(var(--mg),var(--mg)),linear-gradient(var(--mg),var(--mg)),
+    linear-gradient(var(--cy),var(--cy)),linear-gradient(var(--cy),var(--cy)),
+    linear-gradient(var(--mg),var(--mg)),linear-gradient(var(--mg),var(--mg));
+  background-size:16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px;
+  background-repeat:no-repeat;
+  background-position:10px 10px,10px 10px,right 10px top 10px,right 10px top 10px,10px bottom 10px,10px bottom 10px,right 10px bottom 10px,right 10px bottom 10px;
+}
+.proj{background-position:10px 10px,10px 10px,right 10px top 10px,right 10px top 10px,10px bottom 10px,10px bottom 10px,right 10px bottom 10px,right 10px bottom 10px}
+.skill:hover,.proj:hover,.c-card:hover,.tl-card:hover{border-color:var(--cy)}
+.num,.step{color:var(--cy);text-shadow:0 0 12px rgba(34,211,238,.6)}
+.tl.goal .step{color:var(--gold)}
+
+/* glitch on the name */
+.hero-name:hover .word{animation:glitch .5s steps(2) 1}
+@keyframes glitch{
+  0%{transform:translate(0)}20%{transform:translate(-3px,1px);text-shadow:3px 0 var(--cy),-3px 0 var(--mg)}
+  40%{transform:translate(3px,-1px);text-shadow:-3px 0 var(--cy),3px 0 var(--mg)}
+  60%{transform:translate(-2px,0)}80%{transform:translate(2px,1px);text-shadow:2px 0 var(--cy),-2px 0 var(--mg)}100%{transform:none}
+}
+
+/* ---------- Game boot screen (replaces the plain intro look) ---------- */
+.intro .tiny{font-family:var(--hud);letter-spacing:.45em;color:var(--cy)}
+.intro .big{font-family:var(--hud);font-size:clamp(1.3rem,4.4vw,3.6rem);letter-spacing:.12em}
+.intro .role{font-family:var(--tech);font-weight:600}
+.intro .load{width:min(420px,70vw);height:12px;margin:34px auto 0;border:1.5px solid var(--cy);padding:2px;box-shadow:0 0 22px rgba(34,211,238,.45);opacity:0;animation:fadeUp .6s 1.9s ease forwards}
+.intro .load i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--cy) 0 10px,transparent 10px 13px);animation:fillbar 2.3s 2s steps(24) forwards}
+@keyframes fillbar{to{width:100%}}
+.intro .press{margin-top:20px;font-family:var(--hud);font-size:.9rem;letter-spacing:.4em;color:#fff;text-transform:uppercase;opacity:0;animation:blinkIn .9s 4.3s steps(2) infinite}
+@keyframes blinkIn{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+
+/* ---------- HUD ---------- */
+.hud{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:131;display:flex;gap:12px;align-items:center;
+  padding:10px 16px 10px 10px;background:rgba(5,3,14,.78);border:1px solid rgba(34,211,238,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));box-shadow:0 0 30px rgba(34,211,238,.25)}
+.hud-av{width:50px;height:50px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--mg);box-shadow:0 0 16px rgba(217,70,239,.7)}
+.hud-main{display:flex;flex-direction:column;gap:5px;min-width:168px}
+.hud-top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font-family:var(--hud);font-size:.7rem;letter-spacing:.14em}
+.hud-top b{color:#fff;font-weight:800}
+.hud-lv{color:var(--gold);font-weight:800;text-shadow:0 0 12px rgba(251,191,36,.7)}
+.hud-lv.up{animation:lvup .9s ease}
+@keyframes lvup{0%{transform:scale(1)}30%{transform:scale(1.7);color:#fff}100%{transform:scale(1)}}
+.xp{height:8px;background:rgba(255,255,255,.1);border:1px solid rgba(34,211,238,.45);position:relative;overflow:hidden}
+.xp i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--cy),var(--mg));box-shadow:0 0 14px var(--mg);transition:width .25s linear}
+.xp i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 8px,rgba(0,0,0,.35) 8px 10px)}
+.hud-sub{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--tech);font-size:.78rem;letter-spacing:.12em;color:#b8aadd;font-weight:700}
+.hud-xp{color:var(--cy)}
+.sfx{font-family:var(--hud);font-size:.58rem;letter-spacing:.12em;color:#fff;padding:3px 8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06)}
+.sfx[aria-pressed="true"]{border-color:var(--cy);color:var(--cy);box-shadow:0 0 10px rgba(34,211,238,.5)}
+
+/* ---------- Achievement toasts ---------- */
+.toast-wrap{position:fixed;top:84px;right:max(18px,env(safe-area-inset-right,0px));z-index:132;display:flex;flex-direction:column;gap:10px;pointer-events:none}
+.toast{display:flex;align-items:center;gap:14px;min-width:260px;max-width:340px;padding:12px 18px 12px 12px;background:rgba(8,4,20,.9);border:1px solid var(--gold);
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));box-shadow:0 0 34px rgba(251,191,36,.35);
+  transform:translateX(120%);opacity:0;transition:transform .6s cubic-bezier(.2,.9,.2,1),opacity .6s}
+.toast.show{transform:none;opacity:1}
+.toast svg{width:38px;height:38px;flex:none;color:var(--gold);filter:drop-shadow(0 0 10px rgba(251,191,36,.8))}
+.toast small{display:block;font-family:var(--hud);font-size:.58rem;letter-spacing:.24em;color:var(--gold)}
+.toast strong{display:block;font-family:var(--tech);font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;line-height:1.2}
+.toast em{display:block;font-style:normal;font-family:var(--tech);font-size:.85rem;color:#b8aadd}
+
+/* ---------- Crosshair cursor ---------- */
+.xhair{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;z-index:500;pointer-events:none;opacity:0;transition:opacity .3s,width .2s,height .2s,margin .2s,border-color .2s}
+.xhair.on{opacity:1}
+.xhair::before,.xhair::after{content:"";position:absolute;background:var(--cy);box-shadow:0 0 8px var(--cy)}
+.xhair::before{left:50%;top:-6px;bottom:-6px;width:1.5px;margin-left:-.75px;-webkit-mask:linear-gradient(#000 0 9px,transparent 9px calc(100% - 9px),#000 0);mask:linear-gradient(#000 0 9px,transparent 9px calc(100% - 9px),#000 0)}
+.xhair::after{top:50%;left:-6px;right:-6px;height:1.5px;margin-top:-.75px;-webkit-mask:linear-gradient(90deg,#000 0 9px,transparent 9px calc(100% - 9px),#000 0);mask:linear-gradient(90deg,#000 0 9px,transparent 9px calc(100% - 9px),#000 0)}
+.xhair{border:1.5px solid rgba(34,211,238,.55);border-radius:50%}
+.xhair.hot{width:58px;height:58px;margin:-29px 0 0 -29px;border-color:var(--mg)}
+.xhair.hot::before,.xhair.hot::after{background:var(--mg);box-shadow:0 0 8px var(--mg)}
+.xhair.down{transform:scale(.8)}
+.spark{position:fixed;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:1px;background:var(--cy);box-shadow:0 0 10px var(--mg);z-index:501;pointer-events:none;animation:spark .6s ease-out forwards}
+.spark:nth-child(odd){background:var(--mg)}
+@keyframes spark{to{transform:translate(var(--dx),var(--dy)) rotate(180deg) scale(.2);opacity:0}}
+
+@media (max-width:700px){
+  .hud{padding:8px 12px 8px 8px;gap:8px}
+  .hud-av{width:38px;height:38px}
+  .hud-main{min-width:118px}
+  .hud-sub{display:none}
+  .toast-wrap{top:76px;left:14px;right:14px;align-items:center}
+  .toast{min-width:0;width:100%}
+  .scene-card{bottom:84px}
+}
+@media (hover:none){.xhair{display:none}}
+@media (prefers-reduced-motion:reduce){.game-scan{display:none}.xhair{display:none}.intro .load i{animation:none;width:100%}}

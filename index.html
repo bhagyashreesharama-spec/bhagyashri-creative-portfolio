@@ -1,191 +1,724 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bhagyashri Sharma Portfolio</title>
+<meta name="description" content="Portfolio of Bhagyashri Sharma from Delhi, India — Creative Designer & Digital Creator. Website projects, KB Studios Kalp Brahmand and PAWverse Collective.">
+<meta name="theme-color" content="#05030b">
+<link rel="icon" href="images/stickers/b15.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Rajdhani:wght@500;600;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/3d.css">
+<link rel="stylesheet" href="css/cinema.css">
+<link rel="stylesheet" href="css/game.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/reels.css">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080510">
-  <title>Bhagyashri Sharma | Creative Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-  <div class="noise"></div>
-  <div class="cursor-glow"></div>
-  <div class="progress"><span></span></div>
 
-  <header class="topbar">
-    <a class="brand" href="#home">BS<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#work">Projects</a>
-      <a href="#kb">KB Studios</a>
-      <a href="#paw">PAWverse</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<!-- ICON SPRITE -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.02 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.09 24 12.07Z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4L3 21z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path fill="currentColor" d="M9 7.9c.35 2.7 2.6 5.1 6.1 6.3l1.4-1.6-2.1-1.1-1.1.9c-.9-.4-1.9-1.4-2.3-2.3l.9-1.1-1.1-2.1L9 7.9z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M3.5 7.5l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.7 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.7-3.9-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.4-1.2-1.6-1.2-2.7 0-.9.7-1.5 1.7-1.5H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.6" cy="11.4" r="1.2" fill="currentColor"/><circle cx="10.4" cy="7.4" r="1.2" fill="currentColor"/><circle cx="15.2" cy="7.8" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5l2.2 6.3 6.3 2.2-6.3 2.2L12 19.5l-2.2-6.3L3.5 11l6.3-2.2L12 2.5zM19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 4v16M16 4v16M3 9h5M16 9h5M3 15h5M16 15h5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2l8-4.4zM4 7.2l8 4.4 8-4.4M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 3v3M14.5 3v3M9.5 18v3M14.5 18v3M3 9.5h3M3 14.5h3M18 9.5h3M18 14.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-python" viewBox="0 0 24 24"><path d="M12 3c-3.5 0-3.3 1.5-3.3 1.5V7H12v.8H6.6S4 7.5 4 11.5 6.3 15.7 6.3 15.7h1.4v-2s0-2.3 2.3-2.3h3.6s2.1 0 2.1-2V4.6S16.1 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 21c3.5 0 3.3-1.5 3.3-1.5V17H12v-.8h5.4S20 16.5 20 12.5s-2.3-4.2-2.3-4.2h-1.4v2s0 2.3-2.3 2.3h-3.6s-2.1 0-2.1 2v3.8S7.9 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8l7.5 2.8v6c0 4.6-3.1 8.2-7.5 9.6-4.4-1.4-7.5-5-7.5-9.6v-6L12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 12.2l2.4 2.4 4.2-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 
-  <main>
-    <section class="hero scene" id="home">
-      <div class="hero-orb orb-one"></div>
-      <div class="hero-orb orb-two"></div>
-      <div class="hero-grid"></div>
-      <div class="hero-copy">
-        <p class="eyebrow reveal">CREATIVE DESIGNER · DIGITAL CREATOR</p>
-        <h1 class="hero-title">
-          <span class="title-line">BHAGYASHRI</span>
-          <span class="title-line outline">SHARMA<span class="violet-dot">.</span></span>
-        </h1>
-        <p class="hero-sub reveal">I turn ideas into digital experiences.</p>
-        <div class="hero-actions reveal">
-          <a class="pill-button" href="#work">Explore my work <span>↗</span></a>
-          <a class="text-link" href="#about">Discover my story ↓</a>
+<div class="progress" id="progress"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="Bhagyashri Sharma — home">
+    <img src="images/stickers/a02.png" alt="" class="brand-stk"><span>Bhagyashri<b>.</b></span>
+  </a>
+  <nav class="links" id="navLinks" aria-label="Primary">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#kb">KB Studios</a>
+    <a href="#pawverse">PAWverse</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section class="hero" id="home">
+  <div class="hero-stars" aria-hidden="true"><i></i><i></i></div>
+  <canvas class="hero-dust" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-photo reveal" style="--d:.3s">
+      <div class="halo"></div>
+      <div class="floor"></div>
+      <div class="cutout" data-tilt="7"><div class="breath">
+        <img class="cut-base" src="images/photo-hero-portrait.jpg" alt="Black and white portrait of Bhagyashri Sharma with wavy dark hair, clear glasses and a black turtleneck" fetchpriority="high">
+      </div></div>
+      <span class="chip c1"><svg class="ic"><use href="#i-palette"/></svg> Design</span>
+      <span class="chip c2"><svg class="ic"><use href="#i-code"/></svg> Web</span>
+      <span class="chip c3"><svg class="ic"><use href="#i-spark"/></svg> AI Stories</span>
+      <span class="chip c4"><svg class="ic"><use href="#i-cube"/></svg> Web Design</span>
+      <span class="stk hero-stk" data-speed=".12" style="--w:110px;--r:6deg"><img src="images/stickers/b15.png" alt="Anime sticker of Bhagyashri waving hello"></span>
+    </div>
+
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span> Delhi, India</p>
+      <h1 class="hero-name" aria-label="Bhagyashri Sharma">
+        <span class="line"><span class="word">Bhagyashri</span></span>
+        <span class="line grad"><span class="word">Sharma</span></span>
+      </h1>
+      <p class="role reveal" style="--d:.5s"><span id="roleText">Creative Designer</span><i class="caret"></i></p>
+      <p class="lead reveal" style="--d:.65s">I design websites, create AI-powered stories and animation, and share them through KB Studios and PAWverse — a creator who is always learning, building and getting a little braver with every project.</p>
+      <div class="cta reveal" style="--d:.8s">
+        <a class="btn primary" href="#projects">View my projects <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn ghost" href="#contact">Say hello</a>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span>Scroll</a>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Canva Designing</span><i>✦</i><span>AI Content Creation</span><i>✦</i><span>Video Editing</span><i>✦</i><span>Website Design</span><i>✦</i><span>Animation</span><i>✦</i><span>AI Tools</span><i>✦</i><span>Beginner Python</span><i>✦</i><span>Cybersecurity Learning</span><i>✦</i>
+    <span>Canva Designing</span><i>✦</i><span>AI Content Creation</span><i>✦</i><span>Video Editing</span><i>✦</i><span>Website Design</span><i>✦</i><span>Animation</span><i>✦</i><span>AI Tools</span><i>✦</i><span>Beginner Python</span><i>✦</i><span>Cybersecurity Learning</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal left">
+      <div class="offset-frame"></div>
+      <div class="frame" data-tilt="6">
+        <div class="img-wrap"><img src="images/photo-about.jpg" alt="Full-length photo of Bhagyashri Sharma smiling in a black cropped blazer and wide-leg trousers" loading="lazy"></div>
+        <div class="shine"></div>
+      </div>
+      <div class="tag glass"><svg class="ic"><use href="#i-spark"/></svg> Always creating</div>
+      <span class="stk about-stk" data-speed=".1" style="--w:112px;--r:-8deg"><img src="images/stickers/a09.png" alt="Anime sticker of Bhagyashri listening to music with headphones" loading="lazy"></span>
+    </div>
+    <div class="about-copy">
+      <p class="kicker reveal">About me</p>
+      <h2 class="title reveal" style="--d:.1s">Creating with <em>curiosity</em>,<br>learning with purpose.</h2>
+      <p class="reveal" style="--d:.2s">I'm Bhagyashri Sharma, a creative designer and digital creator based in Delhi. I love turning ideas into things people can see and feel — a website, a poster, an animated story, a short reel.</p>
+      <p class="reveal" style="--d:.3s">I run two creative projects of my own: <strong>KB Studios Kalp Brahmand</strong>, where I make AI animation and stories, and <strong>PAWverse Collective</strong>, an animal-welfare initiative that shares kindness for animals through content.</p>
+      <p class="reveal" style="--d:.4s">Right now I'm learning HTML, CSS, JavaScript and Python, and preparing for cyber security — with a long-term goal of becoming a SOC analyst.</p>
+      <ul class="facts reveal" style="--d:.5s">
+        <li class="glass"><b>Delhi</b><span>India</span></li>
+        <li class="glass"><b>Design</b><span>Websites · Posters · Reels</span></li>
+        <li class="glass"><b>Learning</b><span>Web · Python · Cyber</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills" id="skills">
+  <span class="stk sec-stk r" data-speed=".14" style="--w:190px;--r:6deg"><img src="images/stickers/a01.png" alt="Anime sticker of Bhagyashri sitting with a sleepy cat" loading="lazy"></span>
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="kicker reveal">What I do</p>
+      <h2 class="title reveal" style="--d:.1s">Skills &amp; <em>interests</em></h2>
+      <p class="sub reveal" style="--d:.2s">The tools and areas I create with and keep learning every day.</p>
+    </header>
+    <div class="skill-grid">
+      <article class="skill glass reveal" data-tilt="10" style="--d:0s">
+        <img class="skill-stk" src="images/stickers/a06.png" alt="Anime sticker of Bhagyashri pointing at a browser window" loading="lazy">
+        <svg class="ic big"><use href="#i-palette"/></svg>
+        <h3>Canva Designing</h3><p>Posters, social posts and clean visual layouts.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.07s">
+        <img class="skill-stk" src="images/stickers/a10.png" alt="Anime sticker of Bhagyashri with an idea bulb and tablet" loading="lazy">
+        <svg class="ic big"><use href="#i-spark"/></svg>
+        <h3>AI Content Creation</h3><p>Stories, scripts and visuals made with AI tools.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.14s">
+        <img class="skill-stk" src="images/stickers/a14.png" alt="Anime sticker of Bhagyashri holding a camera" loading="lazy">
+        <svg class="ic big"><use href="#i-film"/></svg>
+        <h3>Video Editing</h3><p>Reels and short videos with rhythm and story.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.21s">
+        <img class="skill-stk" src="images/stickers/a03.png" alt="Anime sticker of Bhagyashri with a laptop and a code bubble" loading="lazy">
+        <svg class="ic big"><use href="#i-code"/></svg>
+        <h3>Website Design</h3><p>Responsive, good-looking pages for real businesses.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.28s">
+        <img class="skill-stk" src="images/stickers/a12.png" alt="Anime sticker of Bhagyashri behind a notebook reading Dream Plan Create Grow Repeat" loading="lazy">
+        <svg class="ic big"><use href="#i-cube"/></svg>
+        <h3>Animation</h3><p>Bringing characters and mythological stories to life.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.35s">
+        <img class="skill-stk" src="images/stickers/a07.png" alt="Anime sticker of Bhagyashri resting her chin behind a laptop" loading="lazy">
+        <svg class="ic big"><use href="#i-chip"/></svg>
+        <h3>AI Tools</h3><p>Using the right AI tool for each creative step.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.42s">
+        <img class="skill-stk" src="images/stickers/b08.png" alt="Anime sticker of Bhagyashri typing code on a laptop" loading="lazy">
+        <svg class="ic big"><use href="#i-python"/></svg>
+        <h3>Beginner Python</h3><p>Learning the basics, one small script at a time.</p>
+      </article>
+      <article class="skill glass reveal" data-tilt="10" style="--d:.49s">
+        <img class="skill-stk" src="images/stickers/b07.png" alt="Anime sticker of Bhagyashri thinking with an idea bulb and a stack of books" loading="lazy">
+        <svg class="ic big"><use href="#i-shield"/></svg>
+        <h3>Technology &amp; Cybersecurity</h3><p>Learning how systems work and how to keep them safe.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section projects" id="projects">
+  <span class="stk sec-stk l" data-speed=".12" style="--w:170px;--r:-6deg"><img src="images/stickers/a05.png" alt="Anime sticker of Bhagyashri sipping an iced coffee" loading="lazy"></span>
+  <span class="stk sec-stk r2" data-speed=".16" style="--w:200px;--r:5deg"><img src="images/stickers/a04.png" alt="Anime sticker of Bhagyashri leaning on a stack of books labelled Ideas, Design, Create, Grow" loading="lazy"></span>
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="kicker reveal">Selected work</p>
+      <h2 class="title reveal" style="--d:.1s">Seven <em>website</em> projects</h2>
+      <p class="sub reveal" style="--d:.2s">Hover a card (or tap the play button) to see each homepage in motion.</p>
+    </header>
+
+    <div class="proj-grid">
+      <article class="proj glass reveal" data-tilt="6" style="--d:0s">
+        <div class="proj-media">
+          <img src="images/projects/salon.jpg" alt="Velora Beauty and Hair Studio website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/salon.mp4"></video>
+          <button class="play" data-video="videos/salon.mp4" data-title="Salon &amp; Beauty Website" aria-label="Watch the Salon and Beauty website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-      </div>
-      <div class="hero-visual">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-        <div class="photo-frame">
-          <img src="assets/bhagyashri.jpg" alt="Bhagyashri Sharma">
+        <div class="proj-body"><span class="num">01</span><h3>Salon &amp; Beauty Website</h3><p>Velora Beauty &amp; Hair Studio — an elegant, booking-focused homepage in soft neutral tones.</p><div class="chips"><em>Beauty</em><em>Booking CTA</em><em>Elegant serif</em></div></div>
+        <img class="proj-stk" src="images/stickers/a15.png" alt="Anime sticker of Bhagyashri with a backpack looking back" loading="lazy">
+      </article>
+
+      <article class="proj glass reveal" data-tilt="6" style="--d:.08s">
+        <div class="proj-media">
+          <img src="images/projects/restaurant.jpg" alt="Ember and Oak restaurant website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/restaurant.mp4"></video>
+          <button class="play" data-video="videos/restaurant.mp4" data-title="Restaurant &amp; Cafe Website" aria-label="Watch the Restaurant and Cafe website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-        <div class="float-tag tag-one">CREATIVE MIND ✦</div>
-        <div class="float-tag tag-two">DELHI, INDIA</div>
-        <img class="hero-sticker floaty" src="assets/sticker-about.png" alt="Anime character sticker">
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 08</span></div>
-    </section>
+        <div class="proj-body"><span class="num">02</span><h3>Restaurant &amp; Cafe Website</h3><p>Ember &amp; Oak — a warm neighbourhood-restaurant homepage with menu and table-booking calls to action.</p><div class="chips"><em>Food</em><em>Reservations</em><em>Editorial type</em></div></div>
+        <img class="proj-stk" src="images/stickers/b02.png" alt="Anime sticker of Bhagyashri winking and holding a pen" loading="lazy">
+      </article>
 
-    <section class="about section scene" id="about">
-      <div class="section-number">01 — ABOUT ME</div>
-      <div class="about-layout">
-        <div class="about-art">
-          <div class="art-ring"></div>
-          <img class="section-sticker floaty" src="assets/sticker-about.png" alt="Creative character">
-          <span class="art-caption">A MIND FULL OF IDEAS</span>
+      <article class="proj glass reveal" data-tilt="6" style="--d:.16s">
+        <div class="proj-media">
+          <img src="images/projects/fashion.jpg" alt="Luxéra fashion store website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/fashion.mp4"></video>
+          <button class="play" data-video="videos/fashion.mp4" data-title="Luxe Fashion Store" aria-label="Watch the Luxe Fashion Store screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-        <div class="about-copy">
-          <p class="eyebrow reveal">THE PERSON BEHIND THE PIXELS</p>
-          <h2 class="big-heading reveal">Not just creating.<br><em>Creating with purpose.</em></h2>
-          <p class="body-copy reveal">I'm Bhagyashri Sharma, a creative learner and digital creator from Delhi. I enjoy bringing ideas to life through website design, visual storytelling, AI-powered content and creative projects.</p>
-          <p class="body-copy reveal">I believe in learning by doing, experimenting with ideas and building things that make an impact.</p>
-          <div class="about-facts reveal">
-            <div><strong>07</strong><span>Website projects</span></div>
-            <div><strong>02</strong><span>Creative brands</span></div>
-            <div><strong>∞</strong><span>Ideas in progress</span></div>
-          </div>
+        <div class="proj-body"><span class="num">03</span><h3>Luxe Fashion Store</h3><p>Luxéra — a bold seasonal-collection storefront with search, wishlist and cart.</p><div class="chips"><em>E-commerce</em><em>Full-bleed hero</em><em>Cart UI</em></div></div>
+        <img class="proj-stk" src="images/stickers/b10.png" alt="Anime sticker of Bhagyashri making a peace sign" loading="lazy">
+      </article>
+
+      <article class="proj glass reveal" data-tilt="6" style="--d:0s">
+        <div class="proj-media">
+          <img src="images/projects/hotel.jpg" alt="The Aurelia Resort and Spa website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/hotel.mp4"></video>
+          <button class="play" data-video="videos/hotel.mp4" data-title="Hotel &amp; Resort Website" aria-label="Watch the Hotel and Resort website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-      </div>
-    </section>
+        <div class="proj-body"><span class="num">04</span><h3>Hotel &amp; Resort Website</h3><p>The Aurelia Resort &amp; Spa — a calm, luxury stay experience with a twilight poolside hero.</p><div class="chips"><em>Hospitality</em><em>Booking CTA</em><em>Luxury feel</em></div></div>
+        <img class="proj-stk" src="images/stickers/b12.png" alt="Anime sticker of Bhagyashri thinking with a question bubble" loading="lazy">
+      </article>
 
-    <section class="skills section scene" id="skills">
-      <div class="section-number">02 — WHAT I DO</div>
-      <p class="eyebrow reveal">MY CREATIVE TOOLKIT</p>
-      <h2 class="big-heading reveal">Ideas meet <em>execution.</em></h2>
-      <div class="skill-cloud">
-        <div class="skill-card reveal"><span>01</span><b>Website Design</b><small>Building responsive digital experiences</small><i>↗</i></div>
-        <div class="skill-card reveal"><span>02</span><b>Canva Designing</b><small>Visuals, layouts and brand creatives</small><i>↗</i></div>
-        <div class="skill-card reveal"><span>03</span><b>AI Content Creation</b><small>Creative concepts, images and videos</small><i>↗</i></div>
-        <div class="skill-card reveal"><span>04</span><b>Video Editing</b><small>Reels, storytelling and short videos</small><i>↗</i></div>
-        <div class="skill-card reveal"><span>05</span><b>Creative Animation</b><small>Motion-led visual storytelling</small><i>↗</i></div>
-        <div class="skill-card reveal"><span>06</span><b>Digital Branding</b><small>Creative identity and social content</small><i>↗</i></div>
-      </div>
-      <div class="learning-strip reveal">
-        <span class="pulse-dot"></span>
-        <div><small>CURRENTLY LEARNING</small><strong>Ethical Hacking & Cybersecurity</strong></div>
-        <span class="learning-arrow">↗</span>
-      </div>
-    </section>
-
-    <section class="work section scene" id="work">
-      <div class="section-number">03 — SELECTED WORK</div>
-      <p class="eyebrow reveal">DESIGN · BUILD · EXPERIMENT</p>
-      <h2 class="big-heading reveal">Seven ideas.<br><em>Seven digital worlds.</em></h2>
-      <p class="body-copy reveal">A collection of website concepts and creative builds.</p>
-      <div class="project-grid">
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-01.jpg" alt="Salon and beauty website"><span>01</span></div><div class="project-info"><div><h3>Salon & Beauty</h3><p>Beauty · Lifestyle</p></div><a href="#" aria-label="Open Salon project">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-02.jpg" alt="Restaurant and cafe website"><span>02</span></div><div class="project-info"><div><h3>Restaurant & Café</h3><p>Food · Hospitality</p></div><a href="#">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-03.jpg" alt="Luxury fashion store website"><span>03</span></div><div class="project-info"><div><h3>Luxe Fashion Store</h3><p>Fashion · E-commerce</p></div><a href="#">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-04.jpg" alt="Hotel and resort website"><span>04</span></div><div class="project-info"><div><h3>Hotel & Resort</h3><p>Travel · Hospitality</p></div><a href="#">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-05.jpg" alt="Gym and fitness website"><span>05</span></div><div class="project-info"><div><h3>Gym & Fitness</h3><p>Fitness · Wellness</p></div><a href="#">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-06.jpg" alt="Wanderly travel website"><span>06</span></div><div class="project-info"><div><h3>Wanderly Travel</h3><p>Travel · Exploration</p></div><a href="#">↗</a></div></article>
-        <article class="project-card reveal"><div class="project-image"><img src="assets/website-07.jpg" alt="Pizza restaurant website"><span>07</span></div><div class="project-info"><div><h3>Pizza Restaurant</h3><p>Food · Restaurant</p></div><a href="#">↗</a></div></article>
-      </div>
-      <div class="showreel reveal">
-        <div class="showreel-cover"><img src="assets/website-video-cover.jpg" alt="Website showreel cover"><span class="play-mark">▶</span></div>
-        <div class="showreel-copy"><small>WATCH THE SHOWREEL</small><h3>All websites.<br>One creative journey.</h3><video controls preload="metadata" src="assets/all-websites.mp4"></video></div>
-      </div>
-    </section>
-
-    <section class="brand-section section scene" id="kb">
-      <div class="section-number">04 — CREATIVE BRAND</div>
-      <div class="brand-layout">
-        <div class="brand-copy">
-          <p class="eyebrow reveal">A WORLD OF STORIES & IMAGINATION</p>
-          <h2 class="brand-title reveal">KB <em>STUDIOS</em></h2>
-          <h3 class="brand-subtitle reveal">KALP BRAHMAND</h3>
-          <p class="body-copy reveal">A creative space for AI-powered storytelling, motivational videos, mythology-inspired content and imaginative visual experiences.</p>
-          <a class="pill-button reveal" href="https://www.youtube.com/channel/UCHX5o_Ib46oQnwFnbLHZkNQ/videos" target="_blank" rel="noopener">Explore KB Studios ↗</a>
-          <div class="brand-links reveal"><a href="https://www.instagram.com/kbstudioskalpbrahmand22/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.youtube.com/channel/UCHX5o_Ib46oQnwFnbLHZkNQ/videos" target="_blank" rel="noopener">YouTube ↗</a><span>kbstudioskalpbrahmand@gmail.com</span></div>
+      <article class="proj glass reveal" data-tilt="6" style="--d:.08s">
+        <div class="proj-media">
+          <img src="images/projects/gym.jpg" alt="IronVault Fitness Club website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/gym.mp4"></video>
+          <button class="play" data-video="videos/gym.mp4" data-title="Gym &amp; Fitness Website" aria-label="Watch the Gym and Fitness website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-        <div class="brand-art kb-art"><div class="planet"></div><div class="planet-ring"></div><div class="brand-monogram">KB<span>✦</span></div><img class="section-sticker floaty" src="assets/sticker-projects.png" alt="Creative character"></div>
-      </div>
-      <div class="video-grid">
-        <video controls preload="metadata" src="assets/kb-video-01.mp4"></video>
-        <video controls preload="metadata" src="assets/kb-video-02.mp4"></video>
-        <video controls preload="metadata" src="assets/kb-video-03.mp4"></video>
-        <video controls preload="metadata" src="assets/kb-video-04.mp4"></video>
-      </div>
-    </section>
+        <div class="proj-body"><span class="num">05</span><h3>Gym &amp; Fitness Website</h3><p>IronVault Fitness Club — high-contrast black and orange with strong, athletic typography.</p><div class="chips"><em>Fitness</em><em>Join CTA</em><em>High contrast</em></div></div>
+        <img class="proj-stk" src="images/stickers/a13.png" alt="Anime sticker of Bhagyashri winking with a cheerful fist" loading="lazy">
+      </article>
 
-    <section class="brand-section paw-section section scene" id="paw">
-      <div class="section-number">05 — A PURPOSEFUL INITIATIVE</div>
-      <div class="brand-layout">
-        <div class="brand-art paw-art"><div class="paw-orbit"></div><div class="paw-symbol">♡</div><img class="section-sticker floaty" src="assets/sticker-journey.png" alt="Creative character"></div>
-        <div class="brand-copy">
-          <p class="eyebrow reveal">RESCUE · CARE · PROTECT · GIVE HOPE</p>
-          <h2 class="brand-title reveal">PAWVERSE<br><em>COLLECTIVE</em></h2>
-          <p class="body-copy reveal">A planned animal-welfare initiative built around compassion, awareness and the belief that every paw deserves a home.</p>
-          <a class="pill-button reveal" href="https://bhagyashreesharama-spec.github.io/pawverse/" target="_blank" rel="noopener">Visit PAWverse ↗</a>
-          <div class="brand-links reveal"><a href="https://www.instagram.com/pawversecollective22" target="_blank" rel="noopener">Instagram ↗</a><span>pawversecollective@gmail.com</span></div>
+      <article class="proj glass reveal" data-tilt="6" style="--d:.16s">
+        <div class="proj-media">
+          <img src="images/projects/travel.jpg" alt="Wanderly travel website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/travel.mp4"></video>
+          <button class="play" data-video="videos/travel.mp4" data-title="Wanderly Travel Website" aria-label="Watch the Wanderly Travel website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
-      </div>
-      <div class="video-grid paw-videos">
-        <video controls preload="metadata" src="assets/paw-video-01.mp4"></video>
-        <video controls preload="metadata" src="assets/paw-video-02.mp4"></video>
-        <video controls preload="metadata" src="assets/paw-video-03.mp4"></video>
-      </div>
-    </section>
+        <div class="proj-body"><span class="num">06</span><h3>Wanderly Travel Website</h3><p>Wanderly — a mountain-landscape travel homepage with destinations, trips and sign-in.</p><div class="chips"><em>Travel</em><em>Login / Register</em><em>Cinematic hero</em></div></div>
+        <img class="proj-stk" src="images/stickers/b05.png" alt="Anime sticker of Bhagyashri with a coffee cup and a cat" loading="lazy">
+      </article>
 
-    <section class="journey section scene" id="journey">
-      <div class="section-number">06 — THE JOURNEY</div>
-      <div class="journey-layout">
-        <div><p class="eyebrow reveal">ALWAYS LEARNING, ALWAYS BUILDING</p><h2 class="big-heading reveal">The story is<br><em>still unfolding.</em></h2><p class="body-copy reveal">Every project teaches me something new. Every experiment brings another idea to life. This portfolio is a growing record of that journey.</p></div>
-        <div class="journey-art"><img class="section-sticker floaty" src="assets/sticker-journey.png" alt="Character with books"><div class="journey-star">✳</div></div>
-      </div>
-    </section>
-
-    <section class="contact section scene" id="contact">
-      <div class="section-number">07 — LET'S CONNECT</div>
-      <div class="contact-inner">
-        <img class="contact-sticker floaty" src="assets/sticker-contact.png" alt="Waving character">
-        <p class="eyebrow reveal">HAVE AN IDEA IN MIND?</p>
-        <h2 class="contact-title reveal">LET'S MAKE<br><em>IT HAPPEN.</em></h2>
-        <p class="body-copy reveal">Have a project, collaboration or creative idea? Let's connect.</p>
-        <div class="contact-links reveal">
-          <a href="https://www.linkedin.com/in/bhagyashri-sharma-639087410/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://www.instagram.com/bhagyashri1187/" target="_blank" rel="noopener">Instagram ↗</a>
-          <a href="https://github.com/bhagyashreesharama-spec" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="mailto:ADD-YOUR-PERSONAL-EMAIL">Email ↗</a>
+      <article class="proj glass reveal" data-tilt="6" style="--d:0s">
+        <div class="proj-media">
+          <img src="images/projects/pizza.jpg" alt="Crust and Crave pizza restaurant website homepage" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="videos/pizza.mp4"></video>
+          <button class="play" data-video="videos/pizza.mp4" data-title="Pizza Restaurant Website" aria-label="Watch the Pizza Restaurant website screen recording"><svg class="ic"><use href="#i-play"/></svg></button>
         </div>
+        <div class="proj-body"><span class="num">07</span><h3>Pizza Restaurant Website</h3><p>Crust &amp; Crave — an artisan pizza kitchen with a fiery oven hero, menu and an order bag.</p><div class="chips"><em>Food &amp; Delivery</em><em>Order bag</em><em>Warm palette</em></div></div>
+      </article>
+
+      <!-- Website Demo Showcase Reel -->
+      <a class="reel demo reveal" href="https://www.instagram.com/reel/DebUyDOMTsA/" target="_blank" rel="noopener noreferrer" style="--d:.1s" aria-label="Watch the Website Demo Showcase on Instagram">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Website Demo Showcase</strong><span class="reel-go">Watch Demo on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+        <img class="reel-stk" src="images/stickers/b03.png" alt="Anime sticker of Bhagyashri with a laptop" loading="lazy">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THEBHAGYASHRIERA (personal Instagram website reels) ============ -->
+<section class="section brand era" id="era">
+  <span class="stk sec-stk r" data-speed=".12" style="--w:170px;--r:6deg"><img src="images/stickers/a07.png" alt="Anime sticker of Bhagyashri resting her chin behind a laptop" loading="lazy"></span>
+  <div class="wrap">
+    <header class="brand-head reveal">
+      <div class="logo-box era-logo"><img src="images/stickers/a02.png" alt="Anime sticker of Bhagyashri winking with a peace sign"></div>
+      <div>
+        <p class="kicker">My personal Instagram</p>
+        <h2 class="title">@the<em>bhagyashriera</em></h2>
+        <p class="sub">Cyber security &amp; ethical hacking student, and founder of KB Studios and PAWverse Collective — building websites, stories and kindness, one project at a time.</p>
       </div>
-      <footer><a class="brand" href="#home">BS<span>.</span></a><span>© <span id="year"></span> Bhagyashri Sharma</span><a href="#home">BACK TO TOP ↑</a></footer>
-    </section>
-  </main>
+    </header>
 
-  <script src="script.js"></script>
-</body>
-</html>
+    <ul class="socials reveal">
+      <li><a href="https://www.instagram.com/thebhagyashriera/" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-instagram"/></svg><span>@thebhagyashriera</span></a></li>
+    </ul>
 
+    <h3 class="reels-title reveal">Website Reels</h3>
+    <div class="reel-row era-row">
+      <a class="reel era-card cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DhX6YaNuqJG/" target="_blank" rel="noopener noreferrer" title="A Little Christmas Magic - Christmas Website">
+        <img class="reel-cover" src="images/reels/era1.jpg" alt="Cover of the reel: A Little Christmas Magic" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 1</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>A Little Christmas Magic</strong><small class="era-sub">Christmas Website</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DhVpWpZO9lh/" target="_blank" rel="noopener noreferrer" title="The Prachi Story - Best Friend Birthday Website">
+        <img class="reel-cover" src="images/reels/era2.jpg" alt="Cover of the reel: The Prachi Story" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 2</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>The Prachi Story</strong><small class="era-sub">Best Friend Birthday Website</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DfeKevysQ2Q/" target="_blank" rel="noopener noreferrer" title="Diwali Greeting Website - A Little Diwali Surprise">
+        <img class="reel-cover" src="images/reels/era3.jpg" alt="Cover of the reel: Diwali Greeting Website" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 3</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Diwali Greeting Website</strong><small class="era-sub">A Little Diwali Surprise</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DfR9FPiOBDD/" target="_blank" rel="noopener noreferrer" title="Bhagyashri Sharma Portfolio Website - My own portfolio website">
+        <img class="reel-cover" src="images/reels/era4.jpg" alt="Cover of the reel: Bhagyashri Sharma Portfolio Website" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 4</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Bhagyashri Sharma Portfolio Website</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DebUyDOMTsA/" target="_blank" rel="noopener noreferrer" title="Need A Website? - Business Website Designs: Velora, Ironbuilt, The Aurelia, Ember and more — salon, gym, hotel, restaurant, fashion and travel">
+        <img class="reel-cover" src="images/reels/era5.jpg" alt="Cover of the reel: Need A Website?" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 5</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Need A Website?</strong><small class="era-sub">Business Website Designs</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DdJfMq8M957/" target="_blank" rel="noopener noreferrer" title="Things I Love About You - Romantic Gift Website">
+        <img class="reel-cover" src="images/reels/era6.jpg" alt="Cover of the reel: Things I Love About You" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 6</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Things I Love About You</strong><small class="era-sub">Romantic Gift Website</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel era-card cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DdGafa7uQGb/" target="_blank" rel="noopener noreferrer" title="Cute Personal Websites - Anime Art Garden, Kawaii Anime — many small cute websites together">
+        <img class="reel-cover" src="images/reels/era7.jpg" alt="Cover of the reel: Cute Personal Websites" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 7</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Cute Personal Websites</strong><small class="era-sub">Anime Art Garden, Kawaii Anime</small><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KB STUDIOS ============ -->
+<section class="section brand kb" id="kb">
+  <div class="kb-sky" aria-hidden="true"></div>
+  <span class="stk sec-stk l" data-speed=".14" style="--w:190px;--r:-5deg"><img src="images/stickers/b04.png" alt="Anime sticker of Bhagyashri smiling with headphones" loading="lazy"></span>
+  <span class="stk sec-stk r" data-speed=".1" style="--w:170px;--r:7deg"><img src="images/stickers/a02.png" alt="Anime sticker of Bhagyashri winking with a peace sign and a pen" loading="lazy"></span>
+  <div class="wrap">
+    <header class="brand-head reveal">
+      <div class="logo-box kb-logo">
+        <img src="images/logos/kb-logo.png" alt="KB Studios Kalp Brahmand logo" onerror="this.parentNode.classList.add('nologo');this.remove()">
+        <span class="mono">KB</span>
+      </div>
+      <div>
+        <p class="kicker">A separate creative brand</p>
+        <h2 class="title">KB Studios <em>Kalp Brahmand</em></h2>
+        <p class="sub">Where ancient wisdom meets modern animation — stories of devotion, courage and dharma, told one short reel at a time.</p>
+      </div>
+    </header>
+
+    <ul class="socials reveal">
+      <li><a href="https://www.instagram.com/kalpbrahmand/" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-instagram"/></svg><span>Instagram</span></a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61594781352283" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+      <li><a href="https://whatsapp.com/channel/0029VbCWV5uEVccSrFzQOW3H" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-whatsapp"/></svg><span>WhatsApp Channel</span></a></li>
+      <li><a href="https://www.youtube.com/channel/UCHX5o_Ib46oQnwFnbLHZkNQ/videos" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-youtube"/></svg><span>YouTube</span></a></li>
+    </ul>
+
+    <h3 class="reels-title reveal">Featured Reels</h3>
+    <div class="reel-row collapsed" id="kbReels">
+      <a class="reel cover reveal" style="--d:0s" href="https://www.instagram.com/reel/DfFNfQXhosb/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb25.jpg" alt="Cover of the reel: Hanuman Ji Surya Dev Ko Nigalte Hue" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 1</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Hanuman Ji Surya Dev Ko Nigalte Hue</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.07s" href="https://www.instagram.com/reel/DfHrl9TM9ah/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb26.jpg" alt="Cover of the reel: Krishna Ji Ka Sangharsh" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 2</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Krishna Ji Ka Sangharsh</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.14s" href="https://www.instagram.com/reel/DfKMgsGM00T/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb27.jpg" alt="Cover of the reel: Ganesh Ji Chandra Dev Ko Shraap Dete Hue" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 3</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Ganesh Ji Chandra Dev Ko Shraap Dete Hue</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.21s" href="https://www.instagram.com/reel/DfMOeqUsoaq/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb28.jpg" alt="Cover of the reel: Shiv Ji Neelkanth Kaise Bane" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 4</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Shiv Ji Neelkanth Kaise Bane</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.28s" href="https://www.instagram.com/reel/DfPKtZFhw5Y/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb29.jpg" alt="Cover of the reel: Krishna Ji Mor Pankh Kyun Lagate Hain" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 5</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Krishna Ji Mor Pankh Kyun Lagate Hain</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DfUyFiBRS7g/" target="_blank" rel="noopener noreferrer" title="Krishna ne Pandavo ko mushkil me kyun dala / Arjun ko Pashupatastra kaise mila">
+        <img class="reel-cover" src="images/reels/kb01.jpg" alt="Cover of the reel: Krishna ne Pandavo ko mushkil me kyun dala / Arjun ko Pashupatastra kaise mila" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 6</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Krishna ne Pandavo ko mushkil me kyun dala / Arjun ko Pashupatastra kaise mila</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DfXEHT6MIsd/" target="_blank" rel="noopener noreferrer" title="Bhagwan Vishnu har yug me alag avatar kyun lete hai">
+        <img class="reel-cover" src="images/reels/kb02.jpg" alt="Cover of the reel: Bhagwan Vishnu har yug me alag avatar kyun lete hai" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 7</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Bhagwan Vishnu har yug me alag avatar kyun lete hai</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DfZt8mQSBa_/" target="_blank" rel="noopener noreferrer" title="Dashavatara aur Evolution ka connection">
+        <img class="reel-cover" src="images/reels/kb03.jpg" alt="Cover of the reel: Dashavatara aur Evolution ka connection" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 8</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Dashavatara aur Evolution ka connection</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.28s" href="https://www.instagram.com/reel/DfcOj1uC-Yo/" target="_blank" rel="noopener noreferrer" title="Bina telescope ke prachin Bharat ne brahmand kaise samjha / Aryabhata">
+        <img class="reel-cover" src="images/reels/kb04.jpg" alt="Cover of the reel: Bina telescope ke prachin Bharat ne brahmand kaise samjha / Aryabhata" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 9</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Bina telescope ke prachin Bharat ne brahmand kaise samjha / Aryabhata</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/Dfe3xcOCnXA/" target="_blank" rel="noopener noreferrer" title="Dwarka samundar me kaise doobi">
+        <img class="reel-cover" src="images/reels/kb05.jpg" alt="Cover of the reel: Dwarka samundar me kaise doobi" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 10</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Dwarka samundar me kaise doobi</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/Dg2z5xkhwHo/" target="_blank" rel="noopener noreferrer" title="Tamisra - Narak ka andhera lok / 28 Realms of Naraka">
+        <img class="reel-cover" src="images/reels/kb06.jpg" alt="Cover of the reel: Tamisra - Narak ka andhera lok / 28 Realms of Naraka" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 11</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Tamisra - Narak ka andhera lok / 28 Realms of Naraka</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/Df7MJTARzWD/" target="_blank" rel="noopener noreferrer" title="Sushruta aur prachin Bharat me Plastic Surgery">
+        <img class="reel-cover" src="images/reels/kb07.jpg" alt="Cover of the reel: Sushruta aur prachin Bharat me Plastic Surgery" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 12</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Sushruta aur prachin Bharat me Plastic Surgery</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/Df-IaODs-ks/" target="_blank" rel="noopener noreferrer" title="Narayanastra - Ashwatthama ka divya astra">
+        <img class="reel-cover" src="images/reels/kb08.jpg" alt="Cover of the reel: Narayanastra - Ashwatthama ka divya astra" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 13</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Narayanastra - Ashwatthama ka divya astra</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.28s" href="https://www.instagram.com/reel/DgDBKNhCBNA/" target="_blank" rel="noopener noreferrer" title="Brahmastra - Dronacharya vs Arjun">
+        <img class="reel-cover" src="images/reels/kb09.jpg" alt="Cover of the reel: Brahmastra - Dronacharya vs Arjun" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 14</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Brahmastra - Dronacharya vs Arjun</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DgFlpi9hnrz/" target="_blank" rel="noopener noreferrer" title="Pashupatastra - Shiv ji ne Arjun ko diya sabse khatarnak astra">
+        <img class="reel-cover" src="images/reels/kb10.jpg" alt="Cover of the reel: Pashupatastra - Shiv ji ne Arjun ko diya sabse khatarnak astra" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 15</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Pashupatastra - Shiv ji ne Arjun ko diya sabse khatarnak astra</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DgIdRB4iISP/" target="_blank" rel="noopener noreferrer" title="Agneyastra - Ashwatthama ki aag wala astra">
+        <img class="reel-cover" src="images/reels/kb11.jpg" alt="Cover of the reel: Agneyastra - Ashwatthama ki aag wala astra" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 16</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Agneyastra - Ashwatthama ki aag wala astra</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DgKp6GSNwUh/" target="_blank" rel="noopener noreferrer" title="Agneyastra vs Varunastra - Aag vs Paani">
+        <img class="reel-cover" src="images/reels/kb12.jpg" alt="Cover of the reel: Agneyastra vs Varunastra - Aag vs Paani" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 17</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Agneyastra vs Varunastra - Aag vs Paani</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DgSuc0ShWr0/" target="_blank" rel="noopener noreferrer" title="Vasavi Shakti - Karna ko Indra se mila ek baar wala astra, Ghatotkacha par chala">
+        <img class="reel-cover" src="images/reels/kb13.jpg" alt="Cover of the reel: Vasavi Shakti - Karna ko Indra se mila ek baar wala astra, Ghatotkacha par chala" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 18</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Vasavi Shakti - Karna ko Indra se mila ek baar wala astra, Ghatotkacha par chala</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.28s" href="https://www.instagram.com/reel/Dg-eVvQhjge/" target="_blank" rel="noopener noreferrer" title="Periods paap nahi hai Part 1 - Kamakhya Mandir">
+        <img class="reel-cover" src="images/reels/kb14.jpg" alt="Cover of the reel: Periods paap nahi hai Part 1 - Kamakhya Mandir" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 19</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Periods paap nahi hai Part 1 - Kamakhya Mandir</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DhBHaPUBq-d/" target="_blank" rel="noopener noreferrer" title="Periods me puja kyun nahi Part 2 - Dharm ya parampara">
+        <img class="reel-cover" src="images/reels/kb15.jpg" alt="Cover of the reel: Periods me puja kyun nahi Part 2 - Dharm ya parampara" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 20</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Periods me puja kyun nahi Part 2 - Dharm ya parampara</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DhDqX_zi47E/" target="_blank" rel="noopener noreferrer" title="Periods me puja kyun nahi Part 3 - Shastra kya kehte hai">
+        <img class="reel-cover" src="images/reels/kb16.jpg" alt="Cover of the reel: Periods me puja kyun nahi Part 3 - Shastra kya kehte hai" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 21</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Periods me puja kyun nahi Part 3 - Shastra kya kehte hai</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DhI35IXx1Lh/" target="_blank" rel="noopener noreferrer" title="Barbarika Part 1 - Teen Baan Dhari">
+        <img class="reel-cover" src="images/reels/kb17.jpg" alt="Cover of the reel: Barbarika Part 1 - Teen Baan Dhari" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 22</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Barbarika Part 1 - Teen Baan Dhari</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DhLEtcTi9OQ/" target="_blank" rel="noopener noreferrer" title="Barbarika Part 2 - Krishna ne ped ke patto wali pariksha li">
+        <img class="reel-cover" src="images/reels/kb18.jpg" alt="Cover of the reel: Barbarika Part 2 - Krishna ne ped ke patto wali pariksha li" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 23</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Barbarika Part 2 - Krishna ne ped ke patto wali pariksha li</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.28s" href="https://www.instagram.com/reel/DhLVk-oi10d/" target="_blank" rel="noopener noreferrer" title="Rahu aur Ketu - Shadow Planets">
+        <img class="reel-cover" src="images/reels/kb19.jpg" alt="Cover of the reel: Rahu aur Ketu - Shadow Planets" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 24</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Rahu aur Ketu - Shadow Planets</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DhOIFrKiWl8/" target="_blank" rel="noopener noreferrer" title="Barbarika Sheesh Daan - Khatu Shyam Ji kaise bane">
+        <img class="reel-cover" src="images/reels/kb21.jpg" alt="Cover of the reel: Barbarika Sheesh Daan - Khatu Shyam Ji kaise bane" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 25</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Barbarika Sheesh Daan - Khatu Shyam Ji kaise bane</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/DhTA8MHvLUZ/" target="_blank" rel="noopener noreferrer" title="Bhagavad Gita - Krishna ne Arjun ko dharm samjhaya">
+        <img class="reel-cover" src="images/reels/kb20.jpg" alt="Cover of the reel: Bhagavad Gita - Krishna ne Arjun ko dharm samjhaya" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 26</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Bhagavad Gita - Krishna ne Arjun ko dharm samjhaya</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.14s" href="https://www.instagram.com/reel/DhVkaFPs96T/" target="_blank" rel="noopener noreferrer" title="Narasimha Avatar - Prahlad aur Hiranyakashipu">
+        <img class="reel-cover" src="images/reels/kb22.jpg" alt="Cover of the reel: Narasimha Avatar - Prahlad aur Hiranyakashipu" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 27</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Narasimha Avatar - Prahlad aur Hiranyakashipu</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.21s" href="https://www.instagram.com/reel/DgP4inhP3k7/" target="_blank" rel="noopener noreferrer" title="Nagastra - Karna ka saanp wala astra, Krishna ne Arjun ko bachaya">
+        <img class="reel-cover" src="images/reels/kb31.jpg" alt="Cover of the reel: Nagastra - Karna ka saanp wala astra, Krishna ne Arjun ko bachaya" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 28</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Nagastra - Karna ka saanp wala astra, Krishna ne Arjun ko bachaya</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.28s" href="https://www.instagram.com/reel/DgvDlYQxVDB/" target="_blank" rel="noopener noreferrer" title="Garudastra - Naago ko khatm karne wala astra">
+        <img class="reel-cover" src="images/reels/kb23.jpg" alt="Cover of the reel: Garudastra - Naago ko khatm karne wala astra" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 29</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Garudastra - Naago ko khatm karne wala astra</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/Dg0MdEEClt6/" target="_blank" rel="noopener noreferrer" title="14 Lokas - Hindu Cosmology ke 14 lok">
+        <img class="reel-cover" src="images/reels/kb24.jpg" alt="Cover of the reel: 14 Lokas - Hindu Cosmology ke 14 lok" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 30</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>14 Lokas - Hindu Cosmology ke 14 lok</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.07s" href="https://www.instagram.com/reel/Dhf44X6iR7H/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/kb30.jpg" alt="Cover of the reel: Arjun Fought Shiva?" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 31</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Arjun Fought Shiva?</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+    </div>
+    <div class="more-wrap"><button type="button" class="more-btn" id="kbMore" aria-expanded="false" aria-controls="kbReels">Show all 31 reels</button></div>
+  </div>
+</section>
+
+<!-- ============ PAWVERSE ============ -->
+<section class="section brand paw" id="pawverse">
+  <div class="paw-pattern" aria-hidden="true"></div>
+  <span class="stk sec-stk r" data-speed=".14" style="--w:190px;--r:6deg"><img src="images/stickers/a08.png" alt="Anime sticker of Bhagyashri hugging a happy cat" loading="lazy"></span>
+  <span class="stk sec-stk l" data-speed=".1" style="--w:180px;--r:-6deg"><img src="images/stickers/b13.png" alt="Anime sticker of Bhagyashri cuddling a smiling cat" loading="lazy"></span>
+  <div class="wrap">
+    <header class="brand-head reveal">
+      <div class="logo-box paw-logo">
+        <img src="images/logos/pawverse-logo.png" alt="PAWverse Collective logo" onerror="this.parentNode.classList.add('nologo');this.remove()">
+        <span class="mono">🐾</span>
+      </div>
+      <div>
+        <p class="kicker">An animal-welfare initiative</p>
+        <h2 class="title">PAWverse <em>Collective</em></h2>
+        <p class="sub">Kindness has a voice, and it has paws. Stories, reels and awareness for the animals who cannot speak for themselves.</p>
+      </div>
+    </header>
+
+    <ul class="socials reveal">
+      <li><a href="https://bhagyashreesharama-spec.github.io/pawverse/" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-globe"/></svg><span>Website</span></a></li>
+      <li><a href="https://www.instagram.com/pawversecollective22/" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-instagram"/></svg><span>Instagram</span></a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61594781352283" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+      <li><a href="https://whatsapp.com/channel/0029Vb8qHXJInlqLP4b0Id1A" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-whatsapp"/></svg><span>WhatsApp Channel</span></a></li>
+      <li><a href="mailto:pawversecollective@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><span>pawversecollective@gmail.com</span></a></li>
+    </ul>
+
+    <h3 class="reels-title reveal">Featured Reels</h3>
+    <div class="reel-row paw-row">
+      <a class="reel cover reveal" style="--d:0s" href="https://www.instagram.com/reel/DehX0CiP7P9/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw01.jpg" alt="Cover of the PAWverse reel: He Is Feeling Cold" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 1</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>He Is Feeling Cold</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.1s" href="https://www.instagram.com/reel/DehY9jYPkdr/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw02.jpg" alt="Cover of the PAWverse reel: Join PAWverse Team - Delhi Volunteers" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 2</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Join PAWverse Team - Delhi Volunteers</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:.2s" href="https://www.instagram.com/reel/Delp80aPCgi/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw03.jpg" alt="Cover of the PAWverse reel: Don't Leave Them" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 3</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Don&#39;t Leave Them</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DhN0lc8vc52/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw04.jpg" alt="Cover of the PAWverse reel: He Waited For You" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 4</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>He Waited For You</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.1s" href="https://www.instagram.com/reel/DhTBh4IPY1L/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw05.jpg" alt="Cover of the PAWverse reel: Every Paw Deserves A Home" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 5</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Every Paw Deserves A Home</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.2s" href="https://www.instagram.com/reel/DhVj4jEP32f/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw06.jpg" alt="Cover of the PAWverse reel: No One Saw Me" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 6</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>No One Saw Me</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.0s" href="https://www.instagram.com/reel/DhdTwh9Psw1/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw07.jpg" alt="Cover of the PAWverse reel: Every Animal Deserves Love" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 7</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>Every Animal Deserves Love</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+      <a class="reel cover reveal" style="--d:0.1s" href="https://www.instagram.com/reel/Dhf3zNIPpui/" target="_blank" rel="noopener noreferrer">
+        <img class="reel-cover" src="images/reels/paw08.jpg" alt="Cover of the PAWverse reel: I Am Scared Of Noise" loading="lazy">
+        <span class="reel-badge"><svg class="ic"><use href="#i-instagram"/></svg> Reel 8</span>
+        <span class="reel-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <span class="reel-info"><strong>I Am Scared Of Noise</strong><span class="reel-go">Watch on Instagram <svg class="ic"><use href="#i-arrow"/></svg></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="section journey" id="journey">
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="kicker reveal">The path so far</p>
+      <h2 class="title reveal" style="--d:.1s">My <em>journey</em></h2>
+      <p class="sub reveal" style="--d:.2s">From speaking on stage to building websites — and aiming for cybersecurity next.</p>
+    </header>
+    <ol class="timeline" id="timeline">
+      <span class="line-bg"></span><span class="line-fill" id="lineFill"></span>
+      <li class="tl reveal left">
+        <div class="tl-card glass"><span class="step">Foundation</span><h3>Communication &amp; presentation</h3><p>Built confidence in communication, personality development, presentation and stage speaking at Smart Value Ltd.</p></div>
+        <img class="tl-stk" src="images/stickers/b14.png" alt="Anime sticker of Bhagyashri writing in a notebook beside a stack of books" loading="lazy">
+      </li>
+      <li class="tl reveal right">
+        <div class="tl-card glass"><span class="step">Creating</span><h3>Writing, volunteering &amp; posters</h3><p>Wrote articles, volunteered and designed creative posters with InAmigos Udaan; also made a SEWA reel and a CSR poster.</p></div>
+        <img class="tl-stk" src="images/stickers/b06.png" alt="Anime sticker of Bhagyashri pointing to the side" loading="lazy">
+      </li>
+      <li class="tl reveal left">
+        <div class="tl-card glass"><span class="step">Storytelling</span><h3>KB Studios &amp; PAWverse</h3><p>Started KB Studios Kalp Brahmand for AI animation and stories, and PAWverse Collective to speak up for animals.</p></div>
+        <img class="tl-stk" src="images/stickers/b11.png" alt="Anime sticker of Bhagyashri hugging a tablet" loading="lazy">
+      </li>
+      <li class="tl reveal right">
+        <div class="tl-card glass"><span class="step">Building</span><h3>Websites &amp; an NGO awareness page</h3><p>Designed seven website concepts across beauty, food, fashion, hospitality, fitness, travel and pizza, plus an AI-assisted NGO awareness page.</p></div>
+        <img class="tl-stk" src="images/stickers/a11.png" alt="Anime sticker of Bhagyashri at a laptop beside a Good Ideas Better Days coffee cup" loading="lazy">
+      </li>
+      <li class="tl reveal left">
+        <div class="tl-card glass"><span class="step">Learning now</span><h3>HTML, CSS, JavaScript &amp; Python</h3><p>Learning to code properly so I can build and edit my own websites and tools.</p></div>
+      </li>
+      <li class="tl goal reveal right">
+        <div class="tl-card glass"><span class="step">Future goal</span><h3>Ethical hacking &amp; SOC analyst</h3><p>Preparing for cyber security and ethical hacking, with the goal of becoming a SOC analyst.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <span class="stk sec-stk l" data-speed=".12" style="--w:210px;--r:-5deg"><img src="images/stickers/b01.png" alt="Anime sticker of Bhagyashri at her desk with a laptop and a plant" loading="lazy"></span>
+  <span class="stk sec-stk r" data-speed=".16" style="--w:150px;--r:6deg"><img src="images/stickers/b09.png" alt="Anime sticker of Bhagyashri winking behind a camera" loading="lazy"></span>
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="kicker reveal">Let's connect</p>
+      <h2 class="title reveal" style="--d:.1s">Say <em>hello</em></h2>
+      <p class="sub reveal" style="--d:.2s">Have a project, an idea or just want to talk? I'd love to hear from you.</p>
+    </header>
+    <div class="contact-grid">
+      <a class="c-card glass reveal" data-tilt="10" style="--d:0s" href="mailto:bhagyashreesharama@gmail.com"><svg class="ic big"><use href="#i-mail"/></svg><h3>Gmail</h3><p>bhagyashreesharama@gmail.com</p></a>
+      <a class="c-card glass reveal" data-tilt="10" style="--d:.08s" href="https://www.instagram.com/thebhagyashriera/" target="_blank" rel="noopener noreferrer"><svg class="ic big"><use href="#i-instagram"/></svg><h3>Instagram</h3><p>@thebhagyashriera</p></a>
+      <a class="c-card glass reveal" data-tilt="10" style="--d:.16s" href="https://www.linkedin.com/in/bhagyashree-sharma-639087410/" target="_blank" rel="noopener noreferrer"><svg class="ic big"><use href="#i-linkedin"/></svg><h3>LinkedIn</h3><p>Bhagyashree Sharma</p></a>
+      <a class="c-card glass reveal" data-tilt="10" style="--d:.24s" href="https://github.com/bhagyashreesharama-spec" target="_blank" rel="noopener noreferrer"><svg class="ic big"><use href="#i-github"/></svg><h3>GitHub</h3><p>bhagyashreesharama-spec</p></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <img src="images/stickers/b15.png" alt="Anime sticker of Bhagyashri waving goodbye" class="foot-stk" loading="lazy">
+  <p class="thanks">Thank you for visiting <span>✦</span></p>
+  <p class="copy">© <span id="year">2026</span> Bhagyashri Sharma · Delhi, India</p>
+</footer>
+
+<!-- VIDEO MODAL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-box glass">
+    <button class="modal-x" id="modalClose" aria-label="Close video">✕</button>
+    <h3 id="modalTitle"></h3>
+    <video id="modalVideo" controls playsinline preload="none"></video>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/three3d.js"></script>
+<script src="js/depth3d.js"></script>
+<script src="js/cinema.js"></script>
+<script src="js/game.js"></script>
+<script src="js/alive.js"></script>
+<script src="js/reels.js"></script>
+
+</body></html>

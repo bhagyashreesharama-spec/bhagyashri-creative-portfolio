@@ -1,0 +1,72 @@
+/* Cinematic "movie" layer — loaded after style.css and 3d.css. No content is changed. */
+
+/* ---------- Opening title sequence ---------- */
+.intro{position:fixed;inset:0;z-index:400;background:#020108;display:grid;place-items:center;overflow:hidden;transition:opacity 1s ease,transform 1.2s cubic-bezier(.6,0,.2,1),visibility 0s 1.2s}
+.intro.out{opacity:0;transform:scale(1.25);visibility:hidden;pointer-events:none}
+.intro::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 50% 50%,rgba(124,58,237,.38),transparent 70%);animation:introGlow 3s ease-in-out both}
+.intro .bar{position:absolute;left:0;right:0;height:50vh;background:#000;z-index:2;transition:transform 1.2s cubic-bezier(.7,0,.2,1)}
+.intro .bar.t{top:0;transform-origin:50% 0;animation:barTop 3s cubic-bezier(.7,0,.2,1) both}
+.intro .bar.b{bottom:0;transform-origin:50% 100%;animation:barBottom 3s cubic-bezier(.7,0,.2,1) both}
+@keyframes barTop{0%,55%{transform:scaleY(.12)}100%{transform:scaleY(0)}}
+@keyframes barBottom{0%,55%{transform:scaleY(.12)}100%{transform:scaleY(0)}}
+@keyframes introGlow{0%{opacity:0}35%{opacity:1}100%{opacity:.55}}
+.intro-inner{position:relative;z-index:1;text-align:center;padding:0 20px;animation:push 3.4s cubic-bezier(.3,.1,.2,1) both}
+@keyframes push{0%{transform:scale(.9)}100%{transform:scale(1.14)}}
+.intro .tiny{font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:#c4b5fd;opacity:0;animation:fadeUp 1s .5s ease forwards}
+.intro .big{font-family:var(--head);font-weight:800;font-size:clamp(1.5rem,5vw,4.2rem);letter-spacing:.14em;text-transform:uppercase;line-height:1.1;margin:18px 0 14px;color:#fff;
+  text-shadow:0 0 34px rgba(168,85,247,.8),0 0 80px rgba(217,70,239,.45);opacity:0;filter:blur(18px);animation:focusIn 1.4s .8s cubic-bezier(.2,.7,.2,1) forwards}
+.intro .role{font-size:clamp(.8rem,2vw,1.15rem);letter-spacing:.3em;text-transform:uppercase;color:#e9d5ff;opacity:0;animation:fadeUp 1s 1.7s ease forwards}
+.intro .line{position:relative;width:min(560px,70vw);height:2px;margin:0 auto 26px;background:linear-gradient(90deg,transparent,#a855f7,#fff,#d946ef,transparent);transform:scaleX(0);box-shadow:0 0 24px #a855f7;animation:lineGrow 1.2s .1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes lineGrow{to{transform:scaleX(1)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes focusIn{from{opacity:0;filter:blur(18px);letter-spacing:.4em}to{opacity:1;filter:blur(0);letter-spacing:.14em}}
+.intro .skip{position:absolute;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:3;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#d8b4fe;padding:9px 16px;border:1px solid rgba(168,85,247,.5);border-radius:99px;background:rgba(10,5,24,.6)}
+.intro .skip:hover{background:#7c3aed;color:#fff}
+html.intro-on{overflow:hidden}
+html.intro-on .hero-name .word{animation-delay:2.7s}
+html.intro-on .hero-name .line:nth-child(2) .word{animation-delay:2.9s}
+html.intro-on .hero .reveal{transition-delay:calc(var(--d,0s) + 2.6s)}
+
+/* ---------- Film look: grain, vignette, light leaks ---------- */
+.film-grain{position:fixed;inset:-50%;width:200%;height:200%;z-index:150;pointer-events:none;opacity:.085;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain .7s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-6%,4%)}40%{transform:translate(5%,-7%)}60%{transform:translate(-4%,-3%)}80%{transform:translate(7%,6%)}100%{transform:translate(0,0)}}
+.film-vignette{position:fixed;inset:0;z-index:149;pointer-events:none;background:radial-gradient(ellipse 85% 75% at 50% 50%,transparent 55%,rgba(2,1,8,.55) 100%)}
+.film-leak{position:fixed;inset:0;z-index:148;pointer-events:none;mix-blend-mode:screen;opacity:0;
+  background:linear-gradient(105deg,transparent 30%,rgba(217,70,239,.22) 45%,rgba(251,146,60,.14) 52%,rgba(124,58,237,.2) 60%,transparent 75%);
+  animation:leak 11s ease-in-out 4s infinite}
+@keyframes leak{0%{opacity:0;transform:translateX(-45%)}18%{opacity:1}45%{opacity:0;transform:translateX(45%)}100%{opacity:0;transform:translateX(45%)}}
+
+/* anamorphic lens streak through the hero */
+.hero::before{content:"";position:absolute;left:5%;right:5%;top:50%;height:2px;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(96,165,250,.0) 8%,rgba(147,197,253,.9) 40%,#fff 50%,rgba(217,70,239,.9) 62%,transparent);
+  box-shadow:0 0 30px 6px rgba(168,85,247,.45),0 0 90px 14px rgba(96,165,250,.18);animation:streak 6s ease-in-out infinite}
+@keyframes streak{0%,100%{opacity:.12;transform:scaleX(.55)}50%{opacity:.45;transform:scaleX(1)}}
+
+/* ---------- Scene captions ("SCENE 03 / 08") ---------- */
+.scene-card{position:fixed;left:max(22px,env(safe-area-inset-left,0px));bottom:max(26px,env(safe-area-inset-bottom,0px));z-index:130;pointer-events:none;
+  display:flex;align-items:baseline;gap:14px;padding:10px 20px;border-radius:99px;background:rgba(5,3,11,.62);border:1px solid rgba(168,85,247,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.scene-card.show{opacity:1;transform:none}
+.scene-card b{font-family:var(--head);font-size:.78rem;letter-spacing:.4em;color:#d946ef;text-shadow:0 0 14px rgba(217,70,239,.8)}
+.scene-card span{font-family:var(--head);font-weight:700;font-size:1.3rem;letter-spacing:.22em;text-transform:uppercase;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.9),0 0 24px rgba(168,85,247,.6)}
+
+/* ---------- Camera fly-through: sections move toward / away from the viewer ---------- */
+.section{perspective:1500px}
+.section>.wrap{transform:translate3d(0,0,var(--dz,0px)) rotateX(var(--rz,0deg));transform-origin:50% 50%;will-change:transform}
+
+/* ---------- Letterbox (press C): 2.39:1 cinema bars, great for screen recording ---------- */
+.lbox{position:fixed;left:0;right:0;height:0;background:#000;z-index:260;pointer-events:none;transition:height .8s cubic-bezier(.7,0,.2,1)}
+.lbox.t{top:0}.lbox.b{bottom:0}
+html.lb .lbox{height:11vh}
+html.lb .nav{top:11vh}
+html.lb .scene-card{bottom:calc(11vh + 22px)}
+
+@media (max-width:700px){
+  .scene-card span{font-size:1rem}
+  .film-grain{opacity:.07}
+}
+@media (prefers-reduced-motion:reduce){
+  .film-grain,.film-leak,.hero::before{animation:none}
+  .section>.wrap{transform:none}
+}
